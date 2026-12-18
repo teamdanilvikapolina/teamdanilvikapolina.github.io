@@ -1,0 +1,11 @@
+﻿Вебмастер → Индексирование → Переобход страниц → «Отправленные страницы»
+(сообщение: «Обновление происходит не сразу, а через несколько обновлений базы»)
+
+18.12.2026 22:41  https://teamdanilvikapolina.github.io/                   Уже отслеживается
+18.12.2026 22:41  https://teamdanilvikapolina.github.io/kak-povysit-kvazibuplon.html  Уже отслеживается
+18.12.2026 21:29  https://teamdanilvikapolina.github.io/                   Уже отслеживается
+18.12.2026 21:29  https://teamdanilvikapolina.github.io/kak-povysit-kvazibuplon.html  Уже отслеживается
+
+ВНИМАНИЕ: изменённая страница
+https://teamdanilvikapolina.github.io/chto-takoe-kvazibuplon.html
+в списке отправленных НЕ значится — её нужно добавить в переобход.
